@@ -1,0 +1,19 @@
+{
+  "name": "Workspace Copilot Demo",
+  "slug": "workspace-copilot-demo",
+  "created_at": "2026-05-05T04:49:57.116Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://workspace-copilot-demo-web.onrender.com",
+    "backend_prod": "https://workspace-copilot-demo-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
